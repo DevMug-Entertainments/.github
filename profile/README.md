@@ -57,9 +57,8 @@ If you're passionate, you're welcome here.
 
 ## 📬 Contact Us
 
-📧 Email: [contact@devmug.net](mailto:contact@devmug.net) *(update this)*
-🌐 Website: Coming Soon
-
+📧 Email: [contact@devmug.net](mailto:contact@devmug.net)
+🌐 Website: [DevMug.NET](https://devmug.net)
 ---
 
 ## ⭐ Support Us
