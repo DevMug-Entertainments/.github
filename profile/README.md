@@ -2,7 +2,7 @@
 
 🎮 **Building Games. Crafting Experiences. Creating the Future.**
 
-Welcome to **DevMug Entertainments** — a creative tech studio focused on game development, web solutions, and digital media production.
+Welcome to **DevMug Entertainments** - a creative tech studio focused on game development, web solutions, and digital media production.
 
 ---
 
@@ -39,7 +39,7 @@ Welcome to **DevMug Entertainments** — a creative tech studio focused on game 
 
 ## 🤝 Our Vision
 
-To create unique digital experiences that combine **technology, creativity, and storytelling** — with a special touch of Sri Lankan identity 🇱🇰
+To create unique digital experiences that combine **technology, creativity, and storytelling** - with a special touch of Sri Lankan identity 🇱🇰
 
 ---
 
